@@ -1,6 +1,6 @@
 {% set autogluon_proc_type = "cpu" %}  # [not linux64]
 {% set name = "autogluon.multimodal" %}
-{% set version = "1.6.2" %}
+{% set version = "1.6.3" %}
 
 # {% set autogluon_proc_type = "cpu" if cuda_compiler_version == "None" else "gpu" %}  # [linux64]
 # {% set autogluon_proc_type = "cpu" %}   # [not linux64]
@@ -11,12 +11,12 @@ package:
 
 source:
   url: https://github.com/autogluon/autogluon/archive/refs/tags/v{{ version }}.tar.gz
-  sha256: 34f4569b87d60a60bbd73260c82ca5ed891cb76e7189cbf5ca865c6378af2eec
+  sha256: 7cbcd6fb0e14ebb97855138b0067d9c28a5b7bffdf47fb08acb9ddf9e281b00d
 
 build:
   noarch: python
   script: {{ PYTHON }} -m pip install ./multimodal -vv
-  number: 1
+  number: 0
   script_env:
     - RELEASE=1
 
