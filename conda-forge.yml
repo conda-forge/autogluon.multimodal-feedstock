@@ -4,7 +4,7 @@ github:
 conda_forge_output_validation: true
 bot:
   automerge: true
-  inspection: update-grayskull
+  inspection: update
 build_platform:
   osx_arm64: osx_64
 test: native_and_emulated
